@@ -1,0 +1,15 @@
+Capture,Label,Rows
+Normal_SPAN,Baseline,118449
+Normal_TAP,Baseline,87237
+Scenario1_SPAN,LabPeer_Candidate,4529
+Scenario1_SPAN,Unknown,56609
+Scenario1_TAP,Unknown,38186
+Scenario2_SPAN,Auth_Candidate,32
+Scenario2_SPAN,LabPeer_Candidate,12388
+Scenario2_SPAN,SSH_Attack,25
+Scenario2_SPAN,SSH_Probable,24
+Scenario2_SPAN,Unknown,27469
+Scenario2_TAP,Auth_Candidate,32
+Scenario2_TAP,SSH_Attack,25
+Scenario2_TAP,SSH_Probable,24
+Scenario2_TAP,Unknown,28243

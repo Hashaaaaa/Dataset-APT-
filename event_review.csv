@@ -1,0 +1,7 @@
+Evidence,Capture,RowInCapture,StreamID,Packets,Bytes,Duration,Label
+SMB_time,Scenario1_SPAN,12930,7771,321,50722,747.85289,Unknown
+Web_time,Scenario1_SPAN,11,9,6716,496914,55906.667122,Unknown
+Port8080_only,Scenario1_SPAN,10194,6490,10,630,2.032796,Unknown
+Port8080_only,Scenario1_SPAN,10523,6707,10,630,2.053329,Unknown
+Port8080_only,Scenario1_SPAN,10524,6708,10,630,2.056038,Unknown
+Web_time,Scenario1_TAP,4,3,6719,497136,55931.669327,Unknown

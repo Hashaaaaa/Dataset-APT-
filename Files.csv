@@ -1,0 +1,16 @@
+﻿Phase,Role,Hash,Rows,Invalid,Timed
+Normal,ASA_Firewall,ok,828713,0,828713
+Normal,Admin_PC,ok,5796,0,5796
+Normal,DMZ_Server,ok,96273,0,96273
+Normal,User_PC,ok,13566,0,13566
+Normal,Victim_PC,ok,14804,0,14804
+I,ASA_Firewall,ok,497639,0,497639
+I,Admin_PC,ok,5519,0,5519
+I,DMZ_Server,ok,37553,0,37553
+I,User_PC,ok,3181,0,3181
+I,Victim_PC,ok,4732,0,4732
+II,ASA_Firewall,ok,185443,0,185443
+II,Admin_PC,ok,2008,0,2008
+II,DMZ_Server,ok,34798,0,34798
+II,User_PC,ok,1047,0,1047
+II,Victim_PC,ok,6772,0,6772

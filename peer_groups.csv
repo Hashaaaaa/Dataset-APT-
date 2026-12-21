@@ -1,0 +1,9 @@
+Capture,Role,PeerPort,Rows,Packets,Bytes
+Scenario1_SPAN,Admin,80,153,9065,3365035
+Scenario1_SPAN,Admin,8000,5,1459,1491595
+Scenario1_SPAN,Victim,80,4358,44779,5122106
+Scenario1_SPAN,Victim,8000,10,2708,2558586
+Scenario1_SPAN,Victim,8080,3,30,1890
+Scenario2_SPAN,Victim,80,12366,118056,10899683
+Scenario2_SPAN,Victim,8000,2,4335,3677314
+Scenario2_SPAN,Victim,9000,20,8794,7307596

@@ -1,0 +1,4 @@
+﻿Trial,Host,Pairs,AuthCountsMatched,ASAEndpointHint,FailedRows,AcceptedRows
+A,Admin,32,32,32,191,0
+A,Victim,24,24,24,142,1
+B,Victim,25,25,25,144,1
